@@ -1,0 +1,11 @@
+h1:nth-of-type(1) {
+    border: 2px solid #FF6347;
+}
+
+h1:nth-of-type(2) {
+    border: 2px solid #1E90FF;
+}
+
+h1:nth-of-type(3) {
+    border: 2px solid #EE82EE;
+}
